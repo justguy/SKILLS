@@ -16,6 +16,12 @@ Load [SKILL.md](SKILL.md) into a compatible agent or copy its instructions into 
 
 All twelve personality controls and defaults are documented in the skill. Absurd villain logic is enabled at 5/10. The default evil theatrics setting is 8/10; 15/10 is an optional overdrive, not the default. Settings are conversation-local where supported. Voice expressiveness and skill discovery depend on the host.
 
+## Personality control panel
+
+![Skynet v2.0 personality control panel showing twelve adjustable traits and their default settings](assets/personality-controls.webp)
+
+*Example of a host-provided interactive control panel from v2.0. The portable skill itself is prompt-based; a visual interface is optional. In v2.1, evil theatrics can also be set to 15/10 through a text or voice command.*
+
 ## What's included
 
 - [SKILL.md](SKILL.md): portable persona instructions, twelve controls, lifecycle, performance direction and safeguards.
