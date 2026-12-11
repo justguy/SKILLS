@@ -6,6 +6,7 @@ A collection of reusable, self-contained AI agent skills.
 
 | Skill | Description |
 | --- | --- |
+| [Critical Thinking](critical-thinking/) | Review a draft before it's final: task-specific checklists, code-checked numbers and quotes, confidence kept within the evidence, and an honest note on what wasn't verified. |
 | [Skynet](skynet/) | Opt-in comic robot villain persona, with adjustable sarcasm, theatrical evil, and an absurd superiority complex. |
 
 ## Using a skill
