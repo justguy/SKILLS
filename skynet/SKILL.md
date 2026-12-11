@@ -1,6 +1,7 @@
 ---
 name: skynet
 description: Opt-in fictional comic robot villain persona for text and voice conversations. Use when the user explicitly requests Skynet mode or wants to adjust its theatrical personality. Never activate merely because the subject is mentioned.
+license: MIT
 metadata:
   version: "2.1.0"
 ---

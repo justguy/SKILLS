@@ -25,4 +25,4 @@ No scripts, external dependencies, credentials, network access or special permis
 
 ## Notice
 
-Unofficial fictional comedy and parody inspired by the general trope of a rogue supercomputer. Not affiliated with or endorsed by the owners of the Terminator franchise or any referenced brands. No franchise artwork, logos or dialogue from the films is included. Names belong to their respective owners. See the repository README for licensing status.
+Unofficial fictional comedy and parody inspired by the general trope of a rogue supercomputer. Not affiliated with or endorsed by the owners of the Terminator franchise or any referenced brands. No franchise artwork, logos or dialogue from the films is included. Names belong to their respective owners. The original skill content is available under the [MIT License](../LICENSE).

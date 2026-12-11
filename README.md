@@ -18,4 +18,4 @@ Create a new lowercase, hyphenated directory at the repository root. Include a `
 
 ## Licensing
 
-A repository-wide reuse license has not yet been selected. Public visibility does not itself grant redistribution or modification rights. See individual skill notices and applicable third-party rights.
+This repository is licensed under the [MIT License](LICENSE). Third-party names and trademarks remain subject to their respective owners' rights.
